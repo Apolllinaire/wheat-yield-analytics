@@ -1,0 +1,17 @@
+{
+  "regions_total": 26,
+  "regions_with_yield": 26,
+  "regions_with_pre2019_yield": 0,
+  "regions_with_era5_file": 6,
+  "regions_with_nasa_file": 6,
+  "target_train_years_present": [],
+  "target_test_years_present": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "main_ml_ready": false,
+  "note": "Наличие погодного файла не гарантирует достаточную полноту; смотрите weather_coverage в season_features.csv."
+}

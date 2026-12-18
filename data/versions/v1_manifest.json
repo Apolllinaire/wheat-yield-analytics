@@ -1,0 +1,194 @@
+{
+  "version": "v1",
+  "created_at": "2026-11-10T13:01:49.013797+00:00",
+  "regions_in_registry": 26,
+  "start_year": 2000,
+  "end_year": 2025,
+  "files": [
+    {
+      "path": "data/archive/project_yield_original.sqlite",
+      "bytes": 86016,
+      "sha256": "e09aba9e0f4c876a3377e24af9fe507555547dee994456dfe12ddbb2da301684"
+    },
+    {
+      "path": "data/archive/weather_original.sqlite",
+      "bytes": 11251712,
+      "sha256": "26cd97888711f2ba8d170ec40ae66059a869b9735c2188726ecb0d11584604f3"
+    },
+    {
+      "path": "data/interim/cleaning_report.csv",
+      "bytes": 1452,
+      "sha256": "bb4bfbe9eaccfb68b3261cd15b1d76d71dde957fb825fd4820180f5bbec552a4"
+    },
+    {
+      "path": "data/interim/daily_weather.csv",
+      "bytes": 8005842,
+      "sha256": "ec7dfe1d77a84671a63f2268f4c21d11d09503835d1c5ea5451011eb624f7391"
+    },
+    {
+      "path": "data/interim/daily_weather_all_regions.csv",
+      "bytes": 10087951,
+      "sha256": "a1f5e2d0a0d759b7fdba7d403bb868e4fff039e1a21df827a8c3c7754a80b4c3"
+    },
+    {
+      "path": "data/interim/gtk_source_summary.csv",
+      "bytes": 566,
+      "sha256": "e752e6cb24236229be44ac870780a0652d26bd323bd65da22d5ee18ff4f6f156"
+    },
+    {
+      "path": "data/interim/master_coverage.csv",
+      "bytes": 1419,
+      "sha256": "c08857013a37236438823d1df621527db1f0425413adff3d5a737604268b834e"
+    },
+    {
+      "path": "data/interim/monthly_source_bias.csv",
+      "bytes": 6775,
+      "sha256": "beaa663a0ccfe0592b2791f8daf2da05a8f4cb1b12224c0ddc98b8fb6253f949"
+    },
+    {
+      "path": "data/interim/station_check.csv",
+      "bytes": 1270,
+      "sha256": "003867423a1452a19ce33866227b300a6c92084a3980ababadfb3dc724f18e24"
+    },
+    {
+      "path": "data/processed/clean_yield.csv",
+      "bytes": 15365,
+      "sha256": "47de4915c1a431ba79f62e0dce09c3b5c72737027af36d5fdf15abc537efb66e"
+    },
+    {
+      "path": "data/processed/master_dataset.csv",
+      "bytes": 70161,
+      "sha256": "d0523b75d65dfd8bd4380b1745ceea3b75dfc199c39f5defada400a16c675927"
+    },
+    {
+      "path": "data/processed/season_features.csv",
+      "bytes": 56303,
+      "sha256": "cfe2efda7d759ed0bf3e4f15f1a727cbf5ceba82c10b596e91f49a81e4982787"
+    },
+    {
+      "path": "data/processed/weather_/season_features.csv",
+      "bytes": 55915,
+      "sha256": "946b4b84fec5b5a9afb9f76a6c9f2b419c263422d170744ede10670adcccce93"
+    },
+    {
+      "path": "data/processed/yield_normalized.csv",
+      "bytes": 15666,
+      "sha256": "1ee451e6cf2d98035d80832ecefa63f5bf3545fe901aed52d0fd4967a11f2967"
+    },
+    {
+      "path": "data/raw/emiss/emiss_31533_template.csv",
+      "bytes": 263,
+      "sha256": "83e2e5e4a5549654164391fee21312418c51cdd747929ff253839ff36e765c44"
+    },
+    {
+      "path": "data/raw/faostat_russia_wheat_2000_2024.csv",
+      "bytes": 3515,
+      "sha256": "75cfd3dd6d8d36d5da427d23618cd59534b2bd2386587ef28691453d23b02bb0"
+    },
+    {
+      "path": "data/raw/known_drought_years_template.csv",
+      "bytes": 42,
+      "sha256": "41be656dd2019cf5fc9b7b9f31353f2d17703c0816307678af7f4e38b68e3794"
+    },
+    {
+      "path": "data/raw/nasa_power/belgorod_2000_2024.json",
+      "bytes": 602876,
+      "sha256": "8ce888baa198061ad70cf8c9323e5fabb0044ccd3d4367bbac2c2d9dd62b7f2f"
+    },
+    {
+      "path": "data/raw/nasa_power/krasnodar_2000_2024.json",
+      "bytes": 599054,
+      "sha256": "825085001dfcad1f3a8cb951f64aeb219ea5b517a2c26ddb88e6a8952213c3dc"
+    },
+    {
+      "path": "data/raw/nasa_power/kursk_2000_2024.json",
+      "bytes": 603677,
+      "sha256": "ac6ff6f12f0a3473fb269e10107c397a20aacbf8c8512dac7a168713376c1a0c"
+    },
+    {
+      "path": "data/raw/nasa_power/rostov_2000_2024.json",
+      "bytes": 600089,
+      "sha256": "0b8b2d4a71743f488116699a2d51d69297f20fca0e2cdadc60b6b56d70e70a83"
+    },
+    {
+      "path": "data/raw/nasa_power/volgograd_2000_2024.json",
+      "bytes": 602214,
+      "sha256": "1708abf314a099cc373a7f26f702bc0fb1ed29a56878dd231549cb12ec7732ec"
+    },
+    {
+      "path": "data/raw/nasa_power/voronezh_2000_2024.json",
+      "bytes": 603958,
+      "sha256": "d7f33b5946b39da63c320e9f270cdad8584bf85a9cc6dc5638406b912fc2e404"
+    },
+    {
+      "path": "data/raw/open_meteo/belgorod_2000_2024.json",
+      "bytes": 294910,
+      "sha256": "cc255e43a3a6fa572fc70ef515b8b965be629d2b840c623b0d10471401227442"
+    },
+    {
+      "path": "data/raw/open_meteo/krasnodar_2000_2024.json",
+      "bytes": 294062,
+      "sha256": "9576378d6e5badfc385287d4049cb5025b80fc998040ba8ead0f2e4f8a0db710"
+    },
+    {
+      "path": "data/raw/open_meteo/kursk_2000_2024.json",
+      "bytes": 295503,
+      "sha256": "8d42a6b4a5b81ff7302b3cfc74bb9cea2afd55e9a9642c5998c2280b8c1977f0"
+    },
+    {
+      "path": "data/raw/open_meteo/rostov_2000_2024.json",
+      "bytes": 294380,
+      "sha256": "94a060b90048c8d3e76077f670ff6bfcd0d25f53f7a69b45cb3c1eaaf28c5326"
+    },
+    {
+      "path": "data/raw/open_meteo/volgograd_2000_2024.json",
+      "bytes": 296082,
+      "sha256": "88d9626964f50a8d5c2166bb6295f05bec7426654bdef6efafd5aa5112b15701"
+    },
+    {
+      "path": "data/raw/open_meteo/voronezh_2000_2024.json",
+      "bytes": 295834,
+      "sha256": "29cf0555f7537b6753f7df81764df24a8b3a19a85ce8ee9f02d50ff3a60574cb"
+    },
+    {
+      "path": "data/raw/pogodaiklimat/manifest.json",
+      "bytes": 2608,
+      "sha256": "c57e50c760b431b6e8b0b5881e0259c68fc300bed85c6cf4a1d21b3d64dc90b0"
+    },
+    {
+      "path": "data/raw/pogodaiklimat/rostov_34730_2015_05.csv",
+      "bytes": 3244,
+      "sha256": "9b646f899ad028ed03d052dc418f403caed3cd3c6d32edb07f8a52814b50feeb"
+    },
+    {
+      "path": "data/raw/pogodaiklimat/rostov_34730_2020_05.csv",
+      "bytes": 3241,
+      "sha256": "63abee8bb16d5e4872672837cb56c3ac797af9e1d88ce2f724333a0911cbcdd4"
+    },
+    {
+      "path": "data/raw/pogodaiklimat/voronezh_34123_2015_05.csv",
+      "bytes": 2921,
+      "sha256": "9ba151ddbb008f76c930cd259c1a4cb5240c9c9fbdbbc3d8e5405be32961dc8f"
+    },
+    {
+      "path": "data/raw/pogodaiklimat/voronezh_34123_2020_05.csv",
+      "bytes": 2914,
+      "sha256": "59dcf0c6d55ce46520c8407c322a7221b4f591683aa3b5115acff813e36ebe76"
+    },
+    {
+      "path": "data/raw/rosstat_rf_winter_wheat_2021_2025.csv",
+      "bytes": 1202,
+      "sha256": "fa0faaf14b3066d6d7f53d5da09f9575bf8f64f3de6909dfb20785d1e03bb829"
+    },
+    {
+      "path": "data/raw/weather_download_manifest.csv",
+      "bytes": 1090,
+      "sha256": "8df5bc3b52b473779d2b7ce90c664eaf7f7a827590ba6c68dfa2a2e30dfdadde"
+    },
+    {
+      "path": "data/raw/winter_wheat_regional_2021_2025.csv",
+      "bytes": 10207,
+      "sha256": "60f8bd42a425c7f68e43a517dcb7677f13ca34ddcf8477f196228dd34deebdda"
+    }
+  ]
+}
