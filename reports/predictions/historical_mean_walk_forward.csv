@@ -1,0 +1,19 @@
+﻿model_name,region,region_id,year,y_true,y_pred,split,weather_source
+historical_mean,Белгородская область,1,2023,58.7,46.24666666666666,walk_forward_exploratory,не используется
+historical_mean,Воронежская область,4,2023,46.6,46.24666666666666,walk_forward_exploratory,не используется
+historical_mean,Курская область,8,2023,60.48,46.24666666666666,walk_forward_exploratory,не используется
+historical_mean,Краснодарский край,22,2023,55.85,46.24666666666666,walk_forward_exploratory,не используется
+historical_mean,Волгоградская область,24,2023,33.21,46.24666666666666,walk_forward_exploratory,не используется
+historical_mean,Ростовская область,25,2023,46.37,46.24666666666666,walk_forward_exploratory,не используется
+historical_mean,Белгородская область,1,2024,38.48,47.565000000000005,walk_forward_exploratory,не используется
+historical_mean,Воронежская область,4,2024,28.54,47.565000000000005,walk_forward_exploratory,не используется
+historical_mean,Курская область,8,2024,49.47,47.565000000000005,walk_forward_exploratory,не используется
+historical_mean,Краснодарский край,22,2024,62.79,47.565000000000005,walk_forward_exploratory,не используется
+historical_mean,Волгоградская область,24,2024,20.49,47.565000000000005,walk_forward_exploratory,не используется
+historical_mean,Ростовская область,25,2024,35.71,47.565000000000005,walk_forward_exploratory,не используется
+historical_mean,Белгородская область,1,2025,51.35,45.48541666666667,walk_forward_exploratory,не используется
+historical_mean,Воронежская область,4,2025,42.2,45.48541666666667,walk_forward_exploratory,не используется
+historical_mean,Курская область,8,2025,56.35,45.48541666666667,walk_forward_exploratory,не используется
+historical_mean,Краснодарский край,22,2025,50.58,45.48541666666667,walk_forward_exploratory,не используется
+historical_mean,Волгоградская область,24,2025,30.52,45.48541666666667,walk_forward_exploratory,не используется
+historical_mean,Ростовская область,25,2025,28.08,45.48541666666667,walk_forward_exploratory,не используется

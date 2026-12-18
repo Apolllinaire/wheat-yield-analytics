@@ -1,0 +1,39 @@
+{
+  "model_name": "RandomForestRegressor",
+  "purpose": "technical prototype / exploratory only",
+  "target": "yield_c_ha (ц/га)",
+  "training_rows": 30,
+  "regions": [
+    "Белгородская область",
+    "Волгоградская область",
+    "Воронежская область",
+    "Краснодарский край",
+    "Курская область",
+    "Ростовская область"
+  ],
+  "years": [
+    2021,
+    2025
+  ],
+  "weather_source": "ERA5 (Open-Meteo)",
+  "features": [
+    "precip_oct_jun",
+    "precip_may_jun",
+    "tmean_season",
+    "hot_days",
+    "frost_days",
+    "intense_frost_days",
+    "gtk",
+    "year"
+  ],
+  "random_state": 42,
+  "validation": "walk-forward exploratory on 2023-2025 only; do not treat as final validation",
+  "limitations": [
+    "only six pilot regions",
+    "only five labelled years (2021-2025)",
+    "30 unique region-year targets; not enough for robust generalization",
+    "2025 snapshot for 26 regions is separate and not merged into training",
+    "no 2000-2020 target values available in current package",
+    "model fit on all 30 rows is a demonstration artifact, not a validated future forecast"
+  ]
+}

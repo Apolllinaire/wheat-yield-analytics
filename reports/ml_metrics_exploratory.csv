@@ -1,0 +1,4 @@
+﻿model_name,weather_source,split,evaluation_scope,valid_main_split,n,MAE,RMSE,MAPE,R2
+ExtraTrees_small,ERA5 (Open-Meteo),walk_forward_exploratory,exploratory_short_target_series,False,18,9.632615646381417,11.062687930341147,27.61532455350133,0.18959475458678487
+RandomForest_small,ERA5 (Open-Meteo),walk_forward_exploratory,exploratory_short_target_series,False,18,9.980215459796378,11.761325167538425,28.44105736719858,0.0840043003821983
+historical_mean,не используется,walk_forward_exploratory,exploratory_short_target_series,False,18,10.636296296296297,12.670174205973739,30.305933687993207,-0.06303139952195624
