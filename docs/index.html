@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Инструкция и обзор проекта — Урожайность озимой пшеницы</title>
+  <style>
+    :root {
+      --sage: #748E82;
+      --sage-dark: #566C62;
+      --sage-soft: #E8EEEB;
+      --mist: #F2F4F3;
+      --ink: #232826;
+      --muted: #5F6763;
+      --line: #D6DCD9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      color: var(--ink);
+      background: #FAFBFB;
+      line-height: 1.6;
+    }
+    header {
+      background: var(--sage);
+      color: #fff;
+      padding: 48px 24px;
+    }
+    .wrap { max-width: 1040px; margin: 0 auto; }
+    header h1 { margin: 0 0 12px; font-size: 2rem; line-height: 1.2; }
+    header p { margin: 0; max-width: 780px; opacity: 0.94; font-size: 1.05rem; }
+    main { padding: 36px 24px 64px; }
+    section { margin-bottom: 44px; }
+    h2 {
+      font-size: 1.5rem;
+      color: var(--sage-dark);
+      border-bottom: 2px solid var(--sage-soft);
+      padding-bottom: 8px;
+      margin-bottom: 18px;
+    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+    .card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--sage);
+      padding: 18px;
+      border-radius: 6px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 1.05rem; color: var(--ink); }
+    .card p { margin: 0; font-size: 0.95rem; color: var(--muted); }
+    .figure-box {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 24px;
+    }
+    .figure-box img { max-width: 100%; height: auto; display: block; margin: 0 auto 14px; }
+    .figure-box h3 { margin: 0 0 8px; font-size: 1.15rem; color: var(--sage-dark); }
+    .figure-box p { margin: 0; color: var(--ink); font-size: 0.96rem; }
+    pre {
+      background: var(--mist);
+      border-left: 4px solid var(--sage);
+      padding: 16px;
+      overflow-x: auto;
+      border-radius: 4px;
+      font-size: 0.92rem;
+    }
+    table { width: 100%; border-collapse: collapse; background: #fff; }
+    th, td { border: 1px solid var(--line); padding: 10px 12px; text-align: left; font-size: 0.94rem; }
+    th { background: var(--sage); color: #fff; }
+    tr:nth-child(even) td { background: var(--mist); }
+    footer { text-align: center; padding: 24px; color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--line); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Аналитика и прогнозирование урожайности озимой пшеницы (ЦФО и ЮФО)</h1>
+      <p>Руководство пользователя, описание пользы системы, разбор диаграмм с сайта и структура командной разработки (5 ролей).</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2>Какая польза от проекта</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>1. Раннее выявление рисков</h3>
+          <p>Оценивает вероятность засухи (ГТК &lt; 0,7), жары (&gt; 30 °C), заморозков (≤ −2 °C) и переувлажнения по 24 сценариям погоды.</p>
+        </div>
+        <div class="card">
+          <h3>2. План мер и экономика</h3>
+          <p>«Светофор» регионов, калькулятор выручки (ц/га в рубли) и календарный чек-лист агротехнических мер по срокам сезона.</p>
+        </div>
+        <div class="card">
+          <h3>3. Честная проверка ML</h3>
+          <p>Модели сравниваются с наивным прогнозом региона без заглядывания в будущее (walk-forward и LOYO) на двух источниках: ERA5 и NASA POWER.</p>
+        </div>
+        <div class="card">
+          <h3>4. Воспроизводимость</h3>
+          <p>Единый конвейер от сырых данных до SQLite и 5-страничного веб-интерфейса Streamlit с автоматическими тестами.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Архитектура конвейера</h2>
+      <div class="figure-box">
+        <img src="img/01_pipeline.png" alt="Конвейер системы" />
+        <h3>От сырых данных к управленческому решению</h3>
+        <p>Система объединяет данные Росстата (урожайность) и погодных реанализов ERA5 / NASA POWER, рассчитывает сезонные признаки до 30 июня, обучает ML-модель отклонения от нормы региона, строит сценарные прогнозы на 2026–2030 годы и формирует рекомендации в аналитическом модуле с журналом обратной связи.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Диаграммы сайта и их пояснения</h2>
+
+      <div class="figure-box">
+        <img src="img/site_fig1_yield.png" alt="Динамика урожайности" />
+        <h3>1. Фактическая урожайность по регионам (2021–2025)</h3>
+        <p>Показывает урожайность в ц/га для 6 пилотных регионов. Краснодарский край стабильно выше Волгоградской области из-за почвенно-климатической нормы, поэтому ML-модель учится предсказывать именно погодное отклонение от средней нормы каждого региона.</p>
+      </div>
+
+      <div class="figure-box">
+        <img src="img/site_fig2_gtk.png" alt="ГТК Селянинова" />
+        <h3>2. Гидротермический коэффициент Селянинова (ГТК)</h3>
+        <p>Отношение осадков за май–июнь к сумме температур выше 10 °C. Красная линия (0,7) — граница засухи; 1,0–1,3 — достаточное увлажнение; выше 1,3 — избыток влаги.</p>
+      </div>
+
+      <div class="figure-box">
+        <img src="img/site_fig3_mae.png" alt="Сравнение моделей ML" />
+        <h3>3. Качество моделей (ошибка MAE, ц/га)</h3>
+        <p>На данных ERA5 лучшая модель Extra Trees ошибается на 6,47 ц/га (LOYO), что на 1,3–1,7 ц/га точнее наивного прогноза региона (8,17 ц/га). На NASA POWER этот выигрыш исчезает (9,04 / 8,49 против 8,17), поэтому вывод считается предварительным.</p>
+      </div>
+
+      <div class="figure-box">
+        <img src="img/site_fig4_fact_pred.png" alt="Факт и прогноз" />
+        <h3>4. Факт и прогноз (проверка LOYO на ERA5)</h3>
+        <p>Каждая точка — скрытый при обучении год региона. Чем ближе точка к пунктирной диагонали, тем точнее модель. Сильнейший погодный сигнал в ERA5 — число сильных заморозков ≤ −2 °C (корреляция Спирмена −0,55).</p>
+      </div>
+
+      <div class="figure-box">
+        <img src="img/site_fig5_forecast.png" alt="Сценарный прогноз 2026-2030" />
+        <h3>5. Сценарный прогноз на 2026–2030 годы</h3>
+        <p>Показывает медиану (P50) и коридор разброса (P10–P90) по 24 прошлым погодным сезонам с учётом климатического тренда (пример — Белгородская область). Это оценка диапазона рисков, а не метеопрогноз.</p>
+      </div>
+
+      <div class="figure-box">
+        <img src="img/site_fig6_regions_risk.png" alt="Риски регионов 2026" />
+        <h3>6. Аналитический модуль: риски регионов на 2026 год</h3>
+        <p>Цвет полосы показывает уровень риска (красный — высокий, оранжевый — повышенный, зелёный — обычный), вертикальная черта — норму региона, усы — типичную ошибку модели.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Инструкция по запуску</h2>
+      <pre>python -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+python -m unittest discover tests
+python -m streamlit run src/app/streamlit_app.py</pre>
+      <p>После запуска интерфейс будет доступен по адресу <strong>http://localhost:8501</strong>.</p>
+    </section>
+
+    <section>
+      <h2>Команда проекта (5 ролей и веток Git)</h2>
+      <table>
+        <thead>
+          <tr><th>Роль</th><th>Ветка Git</th><th>Зона ответственности</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Инженер данных</td><td><code>feature/data-engineer</code></td><td>Загрузка Росстата/Roschart, API ERA5 и NASA POWER, <code>build_master.py</code>, SQLite, <code>preflight_ml.py</code></td></tr>
+          <tr><td>Инженер признаков</td><td><code>feature/feature-engineer</code></td><td>Признаки до 30 июня, ГТК Селянинова, риски (<code>risks.py</code>), меры (<code>measures.py</code>), тесты ГТК</td></tr>
+          <tr><td>ML-инженер</td><td><code>feature/ml-engineer</code></td><td><code>ml_pilot.py</code>, <code>train_models.py</code>, временная валидация (<code>walk-forward</code>, <code>LOYO</code>), анализ ошибок</td></tr>
+          <tr><td>Разработчик аналитического модуля</td><td><code>feature/analytics-developer</code></td><td>Сценарии 2026–2030 (<code>future.py</code>), <code>analytics.py</code>, проверки доверия, тесты прогноза</td></tr>
+          <tr><td>Frontend-разработчик и документация</td><td><code>feature/frontend-docs</code></td><td>5-страничный сайт Streamlit (<code>src/app/</code>), Plotly-графики, документация (<code>README.md</code>, <code>docs/</code>)</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>Аналитика урожайности озимой пшеницы (ЦФО и ЮФО) · Пилотный проект</footer>
+</body>
+</html>
