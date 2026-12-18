@@ -1,0 +1,13 @@
+file,source,region,request_url,downloaded_at,period
+raw/nasa_power/belgorod_2000_2024.json,NASA POWER,belgorod,,,1999-10-01..2025-06-30
+raw/nasa_power/krasnodar_2000_2024.json,NASA POWER,krasnodar,,,1999-10-01..2025-06-30
+raw/nasa_power/kursk_2000_2024.json,NASA POWER,kursk,,,1999-10-01..2025-06-30
+raw/nasa_power/rostov_2000_2024.json,NASA POWER,rostov,,,1999-10-01..2025-06-30
+raw/nasa_power/volgograd_2000_2024.json,NASA POWER,volgograd,,,1999-10-01..2025-06-30
+raw/nasa_power/voronezh_2000_2024.json,NASA POWER,voronezh,,,1999-10-01..2025-06-30
+raw/open_meteo/belgorod_2000_2024.json,ERA5 (Open-Meteo),belgorod,,,1999-10-01..2025-06-30
+raw/open_meteo/krasnodar_2000_2024.json,ERA5 (Open-Meteo),krasnodar,,,1999-10-01..2025-06-30
+raw/open_meteo/kursk_2000_2024.json,ERA5 (Open-Meteo),kursk,,,1999-10-01..2025-06-30
+raw/open_meteo/rostov_2000_2024.json,ERA5 (Open-Meteo),rostov,,,1999-10-01..2025-06-30
+raw/open_meteo/volgograd_2000_2024.json,ERA5 (Open-Meteo),volgograd,,,1999-10-01..2025-06-30
+raw/open_meteo/voronezh_2000_2024.json,ERA5 (Open-Meteo),voronezh,,,1999-10-01..2025-06-30

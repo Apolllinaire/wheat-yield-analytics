@@ -1,0 +1,13 @@
+region,source_id,source,rows_raw,duplicate_dates,fill_values_999,tmin_gt_tmax,negative_precip,temp_out_of_range,tmean_filled_from_minmax,missing_days,rows_clean
+Краснодарский край,1,"NASA POWER (MERRA-2, community=ag)",9132,0,0,0,0,0,0,0,9132
+Ростовская область,1,"NASA POWER (MERRA-2, community=ag)",9132,0,0,0,0,0,0,0,9132
+Волгоградская область,1,"NASA POWER (MERRA-2, community=ag)",9132,0,0,0,0,0,0,0,9132
+Воронежская область,1,"NASA POWER (MERRA-2, community=ag)",9132,0,0,0,0,0,0,0,9132
+Белгородская область,1,"NASA POWER (MERRA-2, community=ag)",9132,0,0,0,0,0,0,0,9132
+Курская область,1,"NASA POWER (MERRA-2, community=ag)",9132,0,0,0,0,0,0,0,9132
+Краснодарский край,2,ERA5 через Open-Meteo Historical Weather API,9132,0,0,0,0,0,0,0,9132
+Ростовская область,2,ERA5 через Open-Meteo Historical Weather API,9132,0,0,0,0,0,0,0,9132
+Волгоградская область,2,ERA5 через Open-Meteo Historical Weather API,9132,0,0,0,0,0,0,0,9132
+Воронежская область,2,ERA5 через Open-Meteo Historical Weather API,9132,0,0,0,0,0,0,0,9132
+Белгородская область,2,ERA5 через Open-Meteo Historical Weather API,9132,0,0,0,0,0,0,0,9132
+Курская область,2,ERA5 через Open-Meteo Historical Weather API,9132,0,0,0,0,0,0,0,9132
