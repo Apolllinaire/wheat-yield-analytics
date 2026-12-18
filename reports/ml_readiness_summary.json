@@ -1,0 +1,45 @@
+{
+  "train_period": "до 2018 включительно",
+  "test_period": "2019+",
+  "min_weather_coverage": 0.95,
+  "sources": [
+    {
+      "weather_source": "ERA5 (Open-Meteo)",
+      "rows_total": 156,
+      "regions_with_weather": 6,
+      "regions_with_target": 6,
+      "target_rows_total": 30,
+      "train_rows": 0,
+      "train_years": 0,
+      "test_rows": 30,
+      "test_years": 5,
+      "regions_with_train_target": 0,
+      "regions_with_test_target": 6,
+      "rows_weather_coverage_ge_threshold": 144,
+      "rows_with_all_features": 144,
+      "eligible_for_final_ml": false
+    },
+    {
+      "weather_source": "NASA POWER",
+      "rows_total": 156,
+      "regions_with_weather": 6,
+      "regions_with_target": 6,
+      "target_rows_total": 30,
+      "train_rows": 0,
+      "train_years": 0,
+      "test_rows": 30,
+      "test_years": 5,
+      "regions_with_train_target": 0,
+      "regions_with_test_target": 6,
+      "rows_weather_coverage_ge_threshold": 144,
+      "rows_with_all_features": 144,
+      "eligible_for_final_ml": false
+    }
+  ],
+  "final_ml_allowed": false,
+  "blocking_reasons": [
+    "Нет целевой урожайности до 2018 года.",
+    "Ни один погодный источник не прошёл совокупные условия допуска."
+  ],
+  "policy": "Не создавать фиктивные значения, не интерполировать урожайность, не публиковать метрики при отсутствии теста."
+}

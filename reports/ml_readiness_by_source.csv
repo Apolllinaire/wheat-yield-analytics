@@ -1,0 +1,3 @@
+﻿weather_source,rows_total,regions_with_weather,regions_with_target,target_rows_total,train_rows,train_years,test_rows,test_years,regions_with_train_target,regions_with_test_target,rows_weather_coverage_ge_threshold,rows_with_all_features,eligible_for_final_ml
+ERA5 (Open-Meteo),156,6,6,30,0,0,30,5,0,6,144,144,False
+NASA POWER,156,6,6,30,0,0,30,5,0,6,144,144,False
