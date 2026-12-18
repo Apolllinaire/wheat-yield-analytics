@@ -1,0 +1,60 @@
+{
+  "downloads": [
+    {
+      "station_id": "34730",
+      "station": "Ростов-на-Дону",
+      "region": "Ростовская область",
+      "year": 2015,
+      "month": 5,
+      "file": "data\\raw\\pogodaiklimat\\rostov_34730_2015_05.csv",
+      "request_url": "http://www.pogodaiklimat.ru/weather.php?id=34730&bday=1&fday=31&amonth=5&ayear=2015&bot=2",
+      "downloaded_at": "2026-10-28T00:21:47+00:00",
+      "station_lat": 47.263,
+      "station_lon": 39.8123,
+      "units": "°C; мм/сут",
+      "note": "3-часовые наблюдения, агрегированы по местному времени (UTC+3)"
+    },
+    {
+      "station_id": "34730",
+      "station": "Ростов-на-Дону",
+      "region": "Ростовская область",
+      "year": 2020,
+      "month": 5,
+      "file": "data\\raw\\pogodaiklimat\\rostov_34730_2020_05.csv",
+      "request_url": "http://www.pogodaiklimat.ru/weather.php?id=34730&bday=1&fday=31&amonth=5&ayear=2020&bot=2",
+      "downloaded_at": "2026-10-28T00:21:48+00:00",
+      "station_lat": 47.263,
+      "station_lon": 39.8123,
+      "units": "°C; мм/сут",
+      "note": "3-часовые наблюдения, агрегированы по местному времени (UTC+3)"
+    },
+    {
+      "station_id": "34123",
+      "station": "Воронеж",
+      "region": "Воронежская область",
+      "year": 2015,
+      "month": 5,
+      "file": "data\\raw\\pogodaiklimat\\voronezh_34123_2015_05.csv",
+      "request_url": "http://www.pogodaiklimat.ru/weather.php?id=34123&bday=1&fday=31&amonth=5&ayear=2015&bot=2",
+      "downloaded_at": "2026-10-28T00:21:50+00:00",
+      "station_lat": 51.7152,
+      "station_lon": 39.2155,
+      "units": "°C; мм/сут",
+      "note": "3-часовые наблюдения, агрегированы по местному времени (UTC+3)"
+    },
+    {
+      "station_id": "34123",
+      "station": "Воронеж",
+      "region": "Воронежская область",
+      "year": 2020,
+      "month": 5,
+      "file": "data\\raw\\pogodaiklimat\\voronezh_34123_2020_05.csv",
+      "request_url": "http://www.pogodaiklimat.ru/weather.php?id=34123&bday=1&fday=31&amonth=5&ayear=2020&bot=2",
+      "downloaded_at": "2026-10-28T00:21:51+00:00",
+      "station_lat": 51.7152,
+      "station_lon": 39.2155,
+      "units": "°C; мм/сут",
+      "note": "3-часовые наблюдения, агрегированы по местному времени (UTC+3)"
+    }
+  ]
+}

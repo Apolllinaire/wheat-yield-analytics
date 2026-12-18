@@ -1,0 +1,5 @@
+model_name,weather_source,split,evaluation_scope,valid_main_split,n,MAE,RMSE,MAPE,R2
+historical_mean,не используется,walk_forward,exploratory_short_target_series,False,18,7.058564814814817,8.179816928076805,18.94624648303539,0.5569343430349272
+naive_last,не используется,walk_forward,exploratory_short_target_series,False,18,8.930000000000001,10.574192903269525,23.9023092165517,0.25958471059543686
+linear_trend,не используется,walk_forward,exploratory_short_target_series,False,18,13.173981481484134,15.423548749189164,34.90411493810791,-0.5752501926455671
+holt_linear,не используется,walk_forward,exploratory_short_target_series,False,6,13.850000224606319,17.253701784766864,37.214392292470926,-1.610539946819943

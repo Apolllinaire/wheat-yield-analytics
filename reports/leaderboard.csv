@@ -1,0 +1,5 @@
+model_name,weather_source,split,evaluation_scope,valid_main_split,n,MAE,RMSE,MAPE,R2,source_file,naive_MAE,MAE_improvement_vs_naive_pct
+historical_mean,не используется,walk_forward,exploratory_short_target_series,False,18,7.058564814814817,8.179816928076805,18.94624648303539,0.5569343430349272,baseline_metrics.csv,8.930000000000001,20.956720998714268
+naive_last,не используется,walk_forward,exploratory_short_target_series,False,18,8.930000000000001,10.574192903269523,23.9023092165517,0.2595847105954368,baseline_metrics.csv,8.930000000000001,0.0
+linear_trend,не используется,walk_forward,exploratory_short_target_series,False,18,13.173981481484134,15.423548749189164,34.90411493810791,-0.5752501926455671,baseline_metrics.csv,8.930000000000001,-47.524988594447166
+holt_linear,не используется,walk_forward,exploratory_short_target_series,False,6,13.85000022460632,17.253701784766864,37.214392292470926,-1.610539946819943,baseline_metrics.csv,10.546666666666669,-31.321114645445498

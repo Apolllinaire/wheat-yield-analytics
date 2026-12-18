@@ -1,0 +1,8 @@
+﻿check,result,status
+rows,52,PASS
+unique_regions,26,PASS
+years,2024;2025,PASS
+duplicate_region_year,0,PASS
+missing_yield,0,PASS
+matches_existing_panel,52/52,PASS
+scope_and_unit,all rows: Хозяйства всех категорий; ц/га,PASS

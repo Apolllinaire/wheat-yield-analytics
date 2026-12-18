@@ -1,0 +1,6 @@
+PRAGMA foreign_keys=ON;
+CREATE TABLE IF NOT EXISTS regions(region_id INTEGER PRIMARY KEY, region TEXT UNIQUE NOT NULL, district TEXT NOT NULL, slug TEXT, latitude REAL, longitude REAL);
+CREATE TABLE IF NOT EXISTS yield_observations(region_id INTEGER NOT NULL, year INTEGER NOT NULL, yield_c_ha REAL, crop TEXT, unit TEXT, scope TEXT, source TEXT, source_url TEXT, quality_flag TEXT, PRIMARY KEY(region_id,year), FOREIGN KEY(region_id) REFERENCES regions(region_id));
+CREATE TABLE IF NOT EXISTS weather_features(region_id INTEGER NOT NULL, year INTEGER NOT NULL, district TEXT, weather_source TEXT NOT NULL, precip_oct_jun REAL, precip_may_jun REAL, tmean_season REAL, hot_days INTEGER, frost_days INTEGER, intense_frost_days INTEGER, gtk REAL, gtk_class TEXT, weather_coverage REAL, gtk_coverage REAL, weather_quality TEXT, PRIMARY KEY(region_id,year,weather_source), FOREIGN KEY(region_id) REFERENCES regions(region_id));
+CREATE TABLE IF NOT EXISTS forecasts(model_name TEXT, region_id INTEGER, region TEXT, year INTEGER, weather_source TEXT, y_true REAL, y_pred REAL, split TEXT, evaluation_scope TEXT);
+CREATE TABLE IF NOT EXISTS risk_flags(region_id INTEGER, year INTEGER, weather_source TEXT, drought_flag INTEGER, severe_drought_flag INTEGER, frost_flag INTEGER, heat_flag INTEGER, risk_level TEXT);
